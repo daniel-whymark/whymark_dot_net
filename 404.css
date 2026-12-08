@@ -10,12 +10,9 @@ body#page {
     height: 100%;
 }
 
-.guru {
+.guruMed {
     display: block;
     margin: auto;
-}
-
-.guruMed {
     width: 640px;
     height: 78px;
     border: 6px solid red;

@@ -10,7 +10,7 @@ body {
     font-weight: 600;
 }
 
-.guruMed {
+.guru {
     display: block;
     margin: auto;
     width: fit-content;
@@ -23,17 +23,17 @@ body {
     animation-timing-function: linear;
     text-align: center;
     padding: 20px 64px;
-    letter-spacing: 0px;
+    letter-spacing: 0;
 }
 
-.guruMed p {
-    color: #ff0000;
+.guru p {
+    color: #f00;
     margin: 0;
     transform: scaleY(1.5);
     transform-origin: center;
 }
 
-.guruMed p + p {
+.guru p + p {
     margin-top: 24px;
 }
 
@@ -55,12 +55,15 @@ body {
     0% {
         border-color: red;
     }
+
     49% {
         border-color: red;
     }
+
     50% {
         border-color: black;
     }
+
     99% {
         border-color: black;
     }

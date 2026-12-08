@@ -4,7 +4,9 @@ body {
     cursor: none;
     height: 100%;
     margin: 0;
+    font-family: amiga2, courier, monospaced;
 }
+
 body#page {
     width: 100%;
     height: 100%;

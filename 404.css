@@ -15,15 +15,17 @@ body#page {
 .guruMed {
     display: block;
     margin: auto;
-    width: 640px;
-    height: 78px;
+    width: fit-content;
+    max-width: 70%;
+    height: auto;
     border: 6px solid red;
+    box-sizing: border-box;
     animation-name: border;
     animation-duration: 2s;
     animation-iteration-count: infinite;
     animation-timing-function: linear;
     text-align: center;
-    padding-top: 5px;
+    padding: 5px 16px;
 }
 
 .guruMed p {

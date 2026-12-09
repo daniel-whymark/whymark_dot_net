@@ -10,6 +10,10 @@ body {
     font-weight: 600;
 }
 
+a {
+    cursor: none;
+}
+
 .guru {
     display: block;
     margin: auto;
